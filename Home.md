@@ -4,7 +4,7 @@ I work mostly in the single-cell and CRISPR fields. My PhD work focuses on devel
 
 
 ### Google Cloud:
-* [**Tutorial**: Get started with a new Google VM](Getting-started-with-a-new-Google-VM.md)
+* [**Tutorial**: Get started with a new Google VM](./Getting-started-with-a-new-Google-VM.md)
 * [**Resource**: Resize a persistent disk on the fly](https://medium.com/google-cloud/resize-your-persist-disk-on-google-cloud-on-the-fly-b3491277b718)
 
 ### Linux:
