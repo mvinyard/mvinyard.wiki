@@ -4,13 +4,13 @@ I work mostly in the single-cell and CRISPR fields. My PhD work focuses on devel
 
 
 ### Google Cloud:
-* [**Tutorial**: Get started with a new Google VM](./Getting-started-with-a-new-Google-VM.md)
+* [**Tutorial**: Get started with a new Google VM](https://github.com/mvinyard/mvinyard/wiki/Getting-started-with-a-new-Google-VM)
 * [**Resource**: Resize a persistent disk on the fly](https://medium.com/google-cloud/resize-your-persist-disk-on-google-cloud-on-the-fly-b3491277b718)
 
 ### Linux:
-* [**Tutorial**: Add shortcut access to Jupyter Notebooks](/_tutorials/Add-Shortcut-Access-to-Jupyter-Notebooks.md)
-* [**Tutorial**: Permanently authenticate a GitHub repo](/_tutorials/Permanently-authenticate-a-GitHub-repository.md)
-* [**Tutorial**: Prepare an R kernel for Jupyter Notebooks](/_tutorials/Prepare-an-R-kernel-for-Jupyter-Notebook.md)
+* [**Tutorial**: Add shortcut access to Jupyter Notebooks](https://github.com/mvinyard/mvinyard/wiki/Add-Shortcut-Access-to-Jupyter-Notebooks)
+* [**Tutorial**: Permanently authenticate a GitHub repo](https://github.com/mvinyard/mvinyard/wiki//Permanently-authenticate-a-GitHub-repository.md)
+* [**Tutorial**: Prepare an R kernel for Jupyter Notebooks](https://github.com/mvinyard/mvinyard/wiki/Prepare-an-R-kernel-for-Jupyter-Notebook.md)
 
 ### Python
 
